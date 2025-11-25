@@ -1,0 +1,32 @@
+Hostel Name: Sri Durga Mens and Women Hostel.
+Owner: Chandra Kala Nagi reddy;
+photos: Make  a portfolio with near by locations and include the prime areas(malls, offices, ground).=> About
+facilities, brances,locations,contact, using map to show the nearby locations.
+contact info:
+Nagireddy Prahtap reddy , 
+9059056008.
+facilities: tv, home like food, hot water, 24/7  current and wifi, lift facilites, first-aid facilities,parking, Home ambience for festivals, 24/7 food availablity,  Lunch box provided,
+costs and room avaialabities, AC facilities.
+
+
+Check points:
+domain name =>
+.in or .com
+server capcity
+About section? here we add the catering services section tooo
+and preview once?
+Services=> parking(add lift photo), Catering services,TV, EV Vehicle charging facilties.====> HD images from net
+CC Tv  servailances,
+Mens and womens Seperate PG'S
+
+Ttitle design and rounded border to nav bar title background cover with banana leaf.
+
+
+Create a seperate page for catering services and room sharing. route to next pages........
+
+add the contact info to the footer and also corosuel to about page.
+
+
+
+
+ADD phone pe number and img in the footer.
